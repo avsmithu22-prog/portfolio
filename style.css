@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background-color: #1e293b;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+header h2 {
+    color: #a78bfa;
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 70px 10%;
+    min-height: 250px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #c4b5fd;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #e2e8f0;
+}
+
+p {
+    font-size: 16px;
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#home h1 {
+    font-size: 50px;
+}
+
+#home h2 {
+    color: white;
+}
+
+#home h3 {
+    color: #a78bfa;
+}
+
+
+button {
+    background-color: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #6d28d9;
+}
+
+#home a {
+    color: #c4b5fd;
+    text-decoration: none;
+    border: 1px solid #8b5cf6;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    color: #cbd5e1;
+    margin-bottom: 8px;
+}
+
+
+#projects h3 {
+    color: #a78bfa;
+    margin-top: 20px;
+}
+
+
+#contact a {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+
+footer {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+
+hr {
+    border: 0;
+    border-top: 1px solid #334155;
+}
+
+
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    section {
+        padding: 50px 7%;
+    }
+
+    #home h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+}
+.resume-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #6c63ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
